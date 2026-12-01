@@ -15256,6 +15256,7 @@ cc_prebuilt_library_shared {
                 "libwfdavenhancements",
                 "libhidlbase",
                 "vendor.qti.hardware.wifidisplaysession@1.0",
+                "libwfdservice_shim",
                 "libc++",
                 "libc",
                 "libm",
